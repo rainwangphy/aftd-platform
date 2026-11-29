@@ -2046,6 +2046,8 @@ import AFTD.Kb.GameTheoryEconomics.IsWefxGoods
 import AFTD.Kb.GameTheoryEconomics.IsWefxGoodsUnitWeightsIffIsEfxGoods
 import AFTD.Kb.GameTheoryEconomics.IsWeightedGame
 import AFTD.Kb.GameTheoryEconomics.IsWeightedPropxChores
+import AFTD.Kb.GameTheoryEconomics.IsWeightedUncovered
+import AFTD.Kb.GameTheoryEconomics.IsWeightedUncoveredSingleton
 import AFTD.Kb.GameTheoryEconomics.IteratedRoundRobinItemPreservingSwapsZeroOfCardLe
 import AFTD.Kb.GameTheoryEconomics.JInv
 import AFTD.Kb.GameTheoryEconomics.JinvInit
@@ -2678,6 +2680,7 @@ import AFTD.Kb.GameTheoryEconomics.OnlineLearningSeparatingFunctionalNormalizedL
 import AFTD.Kb.GameTheoryEconomics.OnlineLearningSeparatingWeightSumPos
 import AFTD.Kb.GameTheoryEconomics.OnlineLearningWeakConvexCompactMinimax
 import AFTD.Kb.GameTheoryEconomics.OnlineSingleHighEfxRatio
+import AFTD.Kb.GameTheoryEconomics.OnlineWusWinner
 import AFTD.Kb.GameTheoryEconomics.Op1004TwoTypeEfxFpoEqualRatio
 import AFTD.Kb.GameTheoryEconomics.Op1004TwoTypeEfxFpoSingleType
 import AFTD.Kb.GameTheoryEconomics.Op1172OptimalConstantPotentialFunctionExists
@@ -3949,6 +3952,7 @@ import AFTD.Kb.GameTheoryEconomics.WeightedHarmonicRatioLeOneIff
 import AFTD.Kb.GameTheoryEconomics.WeightedPropxPoChoresIncompatibleNineTwentieths
 import AFTD.Kb.GameTheoryEconomics.WeightedPropxPoChoresIncompatibleThreeSevenths
 import AFTD.Kb.GameTheoryEconomics.WeightedPropxPoChoresIncompatibleTwoFifths
+import AFTD.Kb.GameTheoryEconomics.WeightedUncoveredStepInvariance
 import AFTD.Kb.GameTheoryEconomics.WinnerMonotonicity
 import AFTD.Kb.GameTheoryEconomics.WithTopNatLexAddBinaryLeIff
 import AFTD.Kb.GameTheoryEconomics.WomanCutoffTanking
@@ -13119,6 +13123,7 @@ import AFTD.Kb.Tcs.IsFeasibleMultiflow
 import AFTD.Kb.Tcs.IsFeasibleOfflineTcpSchedule
 import AFTD.Kb.Tcs.IsFeasiblePacking
 import AFTD.Kb.Tcs.IsFeasiblePackingZero
+import AFTD.Kb.Tcs.IsFeasibleParallelSchedule
 import AFTD.Kb.Tcs.IsFeasibleSchedule
 import AFTD.Kb.Tcs.IsFieldBent
 import AFTD.Kb.Tcs.IsFixV0
@@ -13820,6 +13825,8 @@ import AFTD.Kb.Tcs.ListDescentAt
 import AFTD.Kb.Tcs.ListDropTaus
 import AFTD.Kb.Tcs.ListEqNilOfIsEmpty
 import AFTD.Kb.Tcs.ListLongestSuffixMem
+import AFTD.Kb.Tcs.ListSwitches
+import AFTD.Kb.Tcs.ListSwitchesNil
 import AFTD.Kb.Tcs.LittlestoneDim
 import AFTD.Kb.Tcs.LittlestoneDimLeRestrictAddRestrictCompl
 import AFTD.Kb.Tcs.LittlestoneDimSingleton
@@ -15606,6 +15613,12 @@ import AFTD.Kb.Tcs.Op309LocalRepairConflictUncolorableA
 import AFTD.Kb.Tcs.Op309LocalRepairConflictUncolorableB
 import AFTD.Kb.Tcs.Op309LocalUncovered28Arithmetic
 import AFTD.Kb.Tcs.Op309LocallyInjectiveFourdegLift
+import AFTD.Kb.Tcs.Op309NearExtremalP3UpperArithmetic
+import AFTD.Kb.Tcs.Op309NqBadList
+import AFTD.Kb.Tcs.Op309NqBaseList
+import AFTD.Kb.Tcs.Op309NqDenseList
+import AFTD.Kb.Tcs.Op309NqIsSel
+import AFTD.Kb.Tcs.Op309NqRel
 import AFTD.Kb.Tcs.Op309OddRingChordSpacingObstruction
 import AFTD.Kb.Tcs.Op309OddRingGraph
 import AFTD.Kb.Tcs.Op309OverlapPeelHostPairPotentialBound
@@ -15664,6 +15677,7 @@ import AFTD.Kb.Tcs.Op309TriangleThreeDistinctPortsNoTwoRichEdges
 import AFTD.Kb.Tcs.Op309TripleStarForestDegrees
 import AFTD.Kb.Tcs.Op309TripleStarForestProperties
 import AFTD.Kb.Tcs.Op309TrivialSpanningForestReflexivity
+import AFTD.Kb.Tcs.Op309TwentySpliceP3UpperArithmetic
 import AFTD.Kb.Tcs.Op309TwoRichColorsNoThreeEdgePath
 import AFTD.Kb.Tcs.Op309UncoloredAlmostStarForest
 import AFTD.Kb.Tcs.Op309Uniform28FourPaletteKernel
@@ -16881,6 +16895,7 @@ import AFTD.Kb.Tcs.PptQutritSteeredNormalizer
 import AFTD.Kb.Tcs.PptQutritSteeredNormalizerMarginalIdentity
 import AFTD.Kb.Tcs.PptQutritSteeredUnnormalizedEffect
 import AFTD.Kb.Tcs.PredictedTorusError
+import AFTD.Kb.Tcs.PrefixIndicators
 import AFTD.Kb.Tcs.PrefixReversal
 import AFTD.Kb.Tcs.PrefixReversalGcdDiffNecessary
 import AFTD.Kb.Tcs.PrefixReversalGroup
@@ -18247,6 +18262,7 @@ import AFTD.Kb.Tcs.SingleDefectHighStatesOfFactorWord
 import AFTD.Kb.Tcs.SingleFacetIsPartitionable
 import AFTD.Kb.Tcs.SingleIntervalGapQuarterChunk010
 import AFTD.Kb.Tcs.SingleIntervalGapQuarterChunk1020
+import AFTD.Kb.Tcs.SingleJobParallelScheduleFeasible
 import AFTD.Kb.Tcs.SingleSlotAdvantageOfMultislotAdvantage
 import AFTD.Kb.Tcs.SingularValues
 import AFTD.Kb.Tcs.SingularValuesMemSorted
@@ -18470,6 +18486,7 @@ import AFTD.Kb.Tcs.SubsetSumToPartitionSubsetSumToPartitionSoundness
 import AFTD.Kb.Tcs.SubsetTransferTwoComparisons
 import AFTD.Kb.Tcs.SubspaceIncompatibleFamilyDimensionSquared
 import AFTD.Kb.Tcs.SubspaceIncompatibleFamilyOfMicData
+import AFTD.Kb.Tcs.SuffixIndicators
 import AFTD.Kb.Tcs.SuffixSegmentationBoundByChunkVocabulary
 import AFTD.Kb.Tcs.SumBallotWeightEq
 import AFTD.Kb.Tcs.SumBallotWeightMinEq
@@ -18509,6 +18526,10 @@ import AFTD.Kb.Tcs.SustainableGtsStep
 import AFTD.Kb.Tcs.SustainablePathConnectivityOfDescentStep
 import AFTD.Kb.Tcs.SwapIdempotentBraidIffPosetSortingMap
 import AFTD.Kb.Tcs.SwapWitnessW0
+import AFTD.Kb.Tcs.SwitchQk
+import AFTD.Kb.Tcs.SwitchSeq
+import AFTD.Kb.Tcs.SwitchVk
+import AFTD.Kb.Tcs.SwitchVkZero
 import AFTD.Kb.Tcs.Sym2EdgeDegree
 import AFTD.Kb.Tcs.SymB
 import AFTD.Kb.Tcs.SymBApply
@@ -19086,6 +19107,8 @@ import AFTD.Kb.Tcs.TwoLeSimpleGraphTreeEstimate
 import AFTD.Kb.Tcs.TwoLevelEnvironment
 import AFTD.Kb.Tcs.TwoLevelEnvironmentTrace
 import AFTD.Kb.Tcs.TwoLevelPsi
+import AFTD.Kb.Tcs.TwoPartEvenQuartets
+import AFTD.Kb.Tcs.TwoPartTripleSign
 import AFTD.Kb.Tcs.TwoPointMask
 import AFTD.Kb.Tcs.TwoPointMaskMoment
 import AFTD.Kb.Tcs.TwoPointMaskVulnerability
@@ -19208,8 +19231,12 @@ import AFTD.Kb.Tcs.VisitedToFinsetAdd
 import AFTD.Kb.Tcs.VisitedToFinsetOfFinset
 import AFTD.Kb.Tcs.VisitedToFinsetSingleton
 import AFTD.Kb.Tcs.VisitedToFinsetZero
+import AFTD.Kb.Tcs.WagerFractionSquaredLeTelescoping
+import AFTD.Kb.Tcs.WagerFractionSquaredTelescopingSum
 import AFTD.Kb.Tcs.WalkLengthENN
 import AFTD.Kb.Tcs.WassersteinDistLeOfDiameterTwo
+import AFTD.Kb.Tcs.WaterFillingF
+import AFTD.Kb.Tcs.WaterFillingG
 import AFTD.Kb.Tcs.WaterFillingLpOpt
 import AFTD.Kb.Tcs.WeakDegExecution
 import AFTD.Kb.Tcs.WeakDegIsLegal

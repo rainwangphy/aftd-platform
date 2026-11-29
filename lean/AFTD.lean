@@ -11595,6 +11595,7 @@ import AFTD.Kb.Tcs.EventuallyIntegrableComplexLaplaceIntegrandOfMemInteriorConve
 import AFTD.Kb.Tcs.ExactQuantumQueryComplexity
 import AFTD.Kb.Tcs.ExactSteinerHopsetLayeredDagSteinerShortcut
 import AFTD.Kb.Tcs.ExistsAdjOfCompleteBipartiteOneIsContained
+import AFTD.Kb.Tcs.ExistsBipartiteHypotraceableOrder150
 import AFTD.Kb.Tcs.ExistsCompleteMappingStabilizingSylowTwoOfNormal
 import AFTD.Kb.Tcs.ExistsConferenceGraph
 import AFTD.Kb.Tcs.ExistsConnectedAllPowersWellCoveredDiamGe
@@ -15203,6 +15204,7 @@ import AFTD.Kb.Tcs.Op193NoncolorableIfStableAnchorAvoidance
 import AFTD.Kb.Tcs.Op193StableAnchorAvoidanceForcesNonanchor
 import AFTD.Kb.Tcs.Op193TwelveCycleStableTriplesAnchoredEightColoring
 import AFTD.Kb.Tcs.Op1950MinOrderBipartiteHypotraceableGeThree
+import AFTD.Kb.Tcs.Op1950MinOrderBipartiteHypotraceableLtTwoHundred
 import AFTD.Kb.Tcs.Op1952IsTraceableOfIsHamiltonian
 import AFTD.Kb.Tcs.Op1952NotIsHypotraceableOfIsHamiltonian
 import AFTD.Kb.Tcs.Op1957AmbientOddShoresToComponentBarrier
@@ -16058,6 +16060,7 @@ import AFTD.Kb.Tcs.Op874MaxcutSelectedPaletteObstruction
 import AFTD.Kb.Tcs.Op874MaxcutSelectedPaletteObstructionData
 import AFTD.Kb.Tcs.Op874MissingColorInducedEdgesLeVertices
 import AFTD.Kb.Tcs.Op874MixedBooleanCycleHasTwoCrossings
+import AFTD.Kb.Tcs.Op874MonochromaticFactorPentagonNoTwoFourState
 import AFTD.Kb.Tcs.Op874NoAuxiliaryTwoCycle
 import AFTD.Kb.Tcs.Op874NoCutBooleanAllAssignments
 import AFTD.Kb.Tcs.Op874NoCutBooleanBlock0

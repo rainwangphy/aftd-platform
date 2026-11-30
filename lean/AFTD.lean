@@ -11600,7 +11600,9 @@ import AFTD.Kb.Tcs.EvenLinkedDoubleStarCompleteCut
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarDenseCoreUpper
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarDenseNeighborsPure
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarDenseSpanning
+import AFTD.Kb.Tcs.EvenLinkedDoubleStarFixedAnchorPairs
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarFlexibleCore
+import AFTD.Kb.Tcs.EvenLinkedDoubleStarForestSeparateLeafCount
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarLargeArmTransfer
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarLeavesOnSpine
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarOrderedAlternatingCycle
@@ -11608,11 +11610,18 @@ import AFTD.Kb.Tcs.EvenLinkedDoubleStarPaddedBlueCycleUpper
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarPaddedCycleUpper
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarPaddedRedCycleUpper
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarPairedPathForest
+import AFTD.Kb.Tcs.EvenLinkedDoubleStarPairedPathForestAllShortArms
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarPolarizedCycleSwitch
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarPolarizedDenseTips
+import AFTD.Kb.Tcs.EvenLinkedDoubleStarPurePathForestUpper
+import AFTD.Kb.Tcs.EvenLinkedDoubleStarReservedCycleUpper
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarRootedCycleCover
+import AFTD.Kb.Tcs.EvenLinkedDoubleStarShorterLeafAnchors
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarSmallComponentRootPath
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarSmallerArmSubgraph
+import AFTD.Kb.Tcs.EvenLinkedDoubleStarSurplusBroom
+import AFTD.Kb.Tcs.EvenLinkedDoubleStarSurplusCut
+import AFTD.Kb.Tcs.EvenLinkedDoubleStarSurplusRowPath
 import AFTD.Kb.Tcs.EvenLinkedDoubleStarUnpolarizedRootPath
 import AFTD.Kb.Tcs.EvenQuartets
 import AFTD.Kb.Tcs.EvenTotalReservoirAbsorbsIntoShore
@@ -14281,6 +14290,7 @@ import AFTD.Kb.Tcs.MaxDegreeInduceV3LeTwoIffNeighborFilter
 import AFTD.Kb.Tcs.MaxDegreeInduceV3LeTwoOfCardLeThree
 import AFTD.Kb.Tcs.MaxDegreeLeTwoExistsRichNeighborFiveColoring
 import AFTD.Kb.Tcs.MaxInducedLinearForest
+import AFTD.Kb.Tcs.MaxLlDupIsLetterDuplicated
 import AFTD.Kb.Tcs.MaxVertexDiscrepancy
 import AFTD.Kb.Tcs.MaximalChainLowerSet
 import AFTD.Kb.Tcs.MaximalChainMapAutomorphism

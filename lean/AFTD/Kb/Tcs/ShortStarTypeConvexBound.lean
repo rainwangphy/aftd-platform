@@ -2,7 +2,7 @@ import AFTD.Prelude
 import AFTD.Kb.Tcs.C
 
 /-!
-# short_star_type_jensen_bound
+# short_star_type_convex_bound
 
 Topic: combinatorics   Node: b354fc7d938c
 
@@ -252,7 +252,7 @@ lemma short_star_type_jensen_bound_term3_bound {I J : Type*} [Fintype I] [Fintyp
   rw [heq_rhs] at b
   exact b
 
-theorem short_star_type_jensen_bound {I J : Type*} [Fintype I] [Fintype J]
+theorem short_star_type_convex_bound {I J : Type*} [Fintype I] [Fintype J]
     (P : I → J → ℝ) (x : I → ℝ) (y : J → ℝ)
     (hP : ∀ i j, 0 ≤ P i j)
     (hleft : ∀ i, 0 < ShortStarTypes.left P i)

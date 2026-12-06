@@ -1,0 +1,169 @@
+{
+ "generated": 1796575222,
+ "timezone": "Asia/Shanghai (UTC+8)",
+ "day": "2026-12-07",
+ "start": 1796558400,
+ "now_min": 280.4,
+ "release_at": "20:00",
+ "cc_hours": [],
+ "lanes": [
+  {
+   "id": "scheduler",
+   "name": "Scheduler",
+   "role": "Keeps the clock, no model: readings, sessions, release.",
+   "state": "working",
+   "doing": "Keeping the clock",
+   "last": 1796575220,
+   "track": [
+    [
+     0.0,
+     280.4,
+     "working"
+    ]
+   ]
+  },
+  {
+   "id": "gemini",
+   "name": "Proving",
+   "role": "Proves the most valuable ready statement; splits failures.",
+   "state": "working",
+   "doing": "Proving: combinatorics",
+   "last": 1796574389,
+   "track": [
+    [
+     0.0,
+     280.4,
+     "working"
+    ]
+   ]
+  },
+  {
+   "id": "deepseek",
+   "name": "Off-peak proving",
+   "role": "Proves in the provider's cheaper hours.",
+   "state": "working",
+   "doing": "Splitting a hard statement",
+   "last": 1796574557,
+   "track": [
+    [
+     0.0,
+     280.4,
+     "working"
+    ]
+   ]
+  },
+  {
+   "id": "formalize",
+   "name": "Formalizing",
+   "role": "States new papers' problems and results in Lean.",
+   "state": "working",
+   "doing": "Working",
+   "last": 1796574854,
+   "track": [
+    [
+     0.0,
+     280.4,
+     "working"
+    ]
+   ]
+  },
+  {
+   "id": "proposing",
+   "name": "Proposing",
+   "role": "Starts the sessions that raise AFTD's own questions.",
+   "state": "waiting",
+   "doing": "Waiting for the next session",
+   "last": 1796649661,
+   "track": [
+    [
+     0.0,
+     81.0,
+     "working"
+    ],
+    [
+     81.0,
+     280.4,
+     "waiting"
+    ]
+   ]
+  },
+  {
+   "id": "frontier",
+   "name": "Frontier agent",
+   "role": "Claude / Codex / Codex: what the lanes hand up, reviews, new questions.",
+   "state": "working",
+   "doing": "2 Codex, 0 Claude Code",
+   "last": null,
+   "track": [
+    [
+     0.0,
+     280.4,
+     "working"
+    ]
+   ]
+  }
+ ],
+ "today": {
+  "proved": 48,
+  "proved_other": 20,
+  "stated": 28,
+  "stated_other": 136,
+  "research": 0,
+  "adopted": 9,
+  "problems": 0,
+  "results": 0,
+  "handed_up": 9,
+  "closed": 2,
+  "inbox_waiting": 108
+ },
+ "schedule": [
+  {
+   "at": "All day",
+   "what": "The frontier agent's sessions",
+   "state": "running"
+  },
+  {
+   "at": "10:30",
+   "what": "Reading the day's new papers",
+   "state": "next",
+   "began": null,
+   "ended": null
+  },
+  {
+   "at": "13:30",
+   "what": "Reading the day's new papers",
+   "state": "next",
+   "began": null,
+   "ended": null
+  },
+  {
+   "at": "20:00",
+   "what": "The daily release: news, site, explanations",
+   "state": "running"
+  }
+ ],
+ "events": [
+  {
+   "min": 0.0,
+   "kind": "publish",
+   "state": "done",
+   "end": 14.1,
+   "label": "release"
+  },
+  {
+   "min": 870.0,
+   "kind": "next",
+   "label": "reading"
+  },
+  {
+   "min": 1050.0,
+   "kind": "next",
+   "label": "reading"
+  },
+  {
+   "min": 1440,
+   "kind": "next",
+   "label": "release"
+  }
+ ]
+}

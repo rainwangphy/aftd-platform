@@ -12,7 +12,7 @@ Topic: combinatorics   Node: 4aab600fe9b9
 
 Provenance: helper lemma.
 
-The shortest-window height-band-one Hall condition implies the main witness–descent inequality.
+The shortest-window height-band-one matching condition implies the main witness–descent inequality.
 -/
 
 theorem recaman_shortest_band_one_hall_implies_witness_descent

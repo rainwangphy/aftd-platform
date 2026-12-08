@@ -8686,7 +8686,9 @@ import AFTD.Kb.Tcs.BidirectedCongruentEightLift
 import AFTD.Kb.Tcs.BidirectedCutSize
 import AFTD.Kb.Tcs.BidirectedIncidence
 import AFTD.Kb.Tcs.BidirectedMod6Flow
+import AFTD.Kb.Tcs.BidirectedModularFlowHasBoundedLift
 import AFTD.Kb.Tcs.BidirectedMultigraph
+import AFTD.Kb.Tcs.BidirectedMultigraphBalancedOn
 import AFTD.Kb.Tcs.BidirectedMultigraphCongruentSixFlowLiftOfBinarySolution
 import AFTD.Kb.Tcs.BidirectedMultigraphEdgeCut
 import AFTD.Kb.Tcs.BidirectedMultigraphEdgeCutUniv
@@ -8695,6 +8697,7 @@ import AFTD.Kb.Tcs.BidirectedMultigraphNetFlowMulLeft
 import AFTD.Kb.Tcs.BidirectedMultigraphNetFlowSub
 import AFTD.Kb.Tcs.BidirectedMultigraphNetFlowSumVertices
 import AFTD.Kb.Tcs.BidirectedMultigraphNetFlowZero
+import AFTD.Kb.Tcs.BidirectedOrientedNegativeSum
 import AFTD.Kb.Tcs.BidirectedSignedMultigraph
 import AFTD.Kb.Tcs.BidirectedSignedMultigraphHasCongruentLift
 import AFTD.Kb.Tcs.BidirectedSignedMultigraphIncidence
@@ -16524,6 +16527,7 @@ import AFTD.Kb.Tcs.Op1012CompleteBipartiteRandicIndex
 import AFTD.Kb.Tcs.Op1012RandicIndexLeHalfCard
 import AFTD.Kb.Tcs.Op1056AdditiveTwoCheckPenultimateObstruction
 import AFTD.Kb.Tcs.Op1056AlphabetMultiplicityBound
+import AFTD.Kb.Tcs.Op1056AntepenultimateFailureTwoLiftsObstruction
 import AFTD.Kb.Tcs.Op1056BalancedBinaryTernaryPacking
 import AFTD.Kb.Tcs.Op1056BalancedPairRectangleSchedule
 import AFTD.Kb.Tcs.Op1056BelowPlotkinPairProperty
@@ -16620,6 +16624,7 @@ import AFTD.Kb.Tcs.Op1056TwoLiftsNondominantDimensionBound
 import AFTD.Kb.Tcs.Op1056UnitLocatorCarryTemplate
 import AFTD.Kb.Tcs.Op1056UnitLocatorPrefixObstruction
 import AFTD.Kb.Tcs.Op1056UnitLocatorSystematicTemplate
+import AFTD.Kb.Tcs.Op1056WcpCartesianProductCompleteGraphsRecursiveBound
 import AFTD.Kb.Tcs.Op1056WcpForcesLargePrefixDeficit
 import AFTD.Kb.Tcs.Op1058OfDiamLeTwo
 import AFTD.Kb.Tcs.Op1106ForestCarpoolingLengthTwoBound
@@ -19365,6 +19370,7 @@ import AFTD.Kb.Tcs.RecamanFloorAreaCharge
 import AFTD.Kb.Tcs.RecamanFreeDescentCodeImpliesWitnessDescent
 import AFTD.Kb.Tcs.RecamanFreeDescentCodeProperty
 import AFTD.Kb.Tcs.RecamanFreeWindowHasTwo
+import AFTD.Kb.Tcs.RecamanHeightBandCoversSpan
 import AFTD.Kb.Tcs.RecamanHeightRepairShortObstruction
 import AFTD.Kb.Tcs.RecamanHigherDirectImpliesOneForward
 import AFTD.Kb.Tcs.RecamanHigherDirectRepairFalse

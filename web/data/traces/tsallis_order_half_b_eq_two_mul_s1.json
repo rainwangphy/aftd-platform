@@ -1,0 +1,1 @@
+{"name":"tsallis_order_half_b_eq_two_mul_s1","v":1,"source_hash":"416e085ee316ac37","lines":["p : ℝ","⊢ tsallis_order_half_b p = 2 * tsallis_s1 p"],"goals":[[0,1]],"steps":[{"line":4,"col":2,"end_line":4,"end_col":5,"tactic":"rfl","before":[0],"after":[],"used":["Real","Eq.refl","tsallis_order_half_b"]}],"steps_total":1,"truncated":false}

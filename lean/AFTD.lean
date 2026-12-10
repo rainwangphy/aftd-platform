@@ -3930,6 +3930,7 @@ import AFTD.Kb.GameTheoryEconomics.SubtractionDual
 import AFTD.Kb.GameTheoryEconomics.SubtractionDualCriterion
 import AFTD.Kb.GameTheoryEconomics.SubtractionDualMutualIffPartition
 import AFTD.Kb.GameTheoryEconomics.SubtractionGameComplLosingSetSubsetAdd
+import AFTD.Kb.GameTheoryEconomics.SubtractionGameCriterionForLosingSet
 import AFTD.Kb.GameTheoryEconomics.SubtractionGameFamily
 import AFTD.Kb.GameTheoryEconomics.SubtractionGameFamilyMemMax
 import AFTD.Kb.GameTheoryEconomics.SubtractionGameLosingSetDisjointAdd
@@ -11886,6 +11887,7 @@ import AFTD.Kb.Tcs.DescendingBandPointMem
 import AFTD.Kb.Tcs.DescendingBandPoints
 import AFTD.Kb.Tcs.DescendingBandSet
 import AFTD.Kb.Tcs.DescendingBandVulnerability
+import AFTD.Kb.Tcs.DetRowMultilinear
 import AFTD.Kb.Tcs.DeterministicWeightedBurningApproxAlgorithm
 import AFTD.Kb.Tcs.DfaBoxProd
 import AFTD.Kb.Tcs.DfaIsSeqSubsetSyncChoice
@@ -12530,6 +12532,7 @@ import AFTD.Kb.Tcs.EqualLimbDistanceTableCancellation
 import AFTD.Kb.Tcs.EqualLimbTerminalDistanceOrbitObstruction
 import AFTD.Kb.Tcs.EqualityClassicalBehaviour
 import AFTD.Kb.Tcs.EquivPermPermMatrixMemUnitaryGroup
+import AFTD.Kb.Tcs.EquivariantSimplicialMapBarycentricToJoin
 import AFTD.Kb.Tcs.ErdosGinzburgZivConstant
 import AFTD.Kb.Tcs.ErdosGyarfasHasSetColoring
 import AFTD.Kb.Tcs.ErdosGyarfasIsSetColoring
@@ -14430,6 +14433,7 @@ import AFTD.Kb.Tcs.IsAdmissibleListAssignment
 import AFTD.Kb.Tcs.IsAlgorithm1Output
 import AFTD.Kb.Tcs.IsAlmostQuantum
 import AFTD.Kb.Tcs.IsAlmostQuantumOfIsCommutingQuantum
+import AFTD.Kb.Tcs.IsAlternatingTransitiveSet
 import AFTD.Kb.Tcs.IsAlternatingWord
 import AFTD.Kb.Tcs.IsAmplyRegular
 import AFTD.Kb.Tcs.IsAngleConfig
@@ -14973,6 +14977,9 @@ import AFTD.Kb.Tcs.IteratedTreewidthLeInsertDominant
 import AFTD.Kb.Tcs.IteratedTreewidthLeMono
 import AFTD.Kb.Tcs.IteratedTreewidthLeZeroTop
 import AFTD.Kb.Tcs.IteratedTreewidthTop
+import AFTD.Kb.Tcs.JeffreysRenyiAdmissible
+import AFTD.Kb.Tcs.JeffreysRenyiDiv
+import AFTD.Kb.Tcs.JeffreysRenyiSdpi
 import AFTD.Kb.Tcs.JensenOperatorInequalityBlockDiagonal
 import AFTD.Kb.Tcs.JensenOperatorInequalityBlockDiagonalEqBlockOp
 import AFTD.Kb.Tcs.JensenOperatorInequalityBlockDiagonalEqBlockOpWrap
@@ -16245,6 +16252,8 @@ import AFTD.Kb.Tcs.MultigraphMaxMultAt
 import AFTD.Kb.Tcs.MultigraphTruncation
 import AFTD.Kb.Tcs.MultigraphTruncationAdjExternal
 import AFTD.Kb.Tcs.MultigraphTruncationNotAdj
+import AFTD.Kb.Tcs.MultilinearTensorRank
+import AFTD.Kb.Tcs.MultilinearTensorRankLe
 import AFTD.Kb.Tcs.MultipartiteGameBobBoundGeMinThreshold
 import AFTD.Kb.Tcs.MultipartiteGameThresholdMinimizerSmallExcess
 import AFTD.Kb.Tcs.MultiqubitDofInequalityFails
@@ -17589,6 +17598,7 @@ import AFTD.Kb.Tcs.Op3354AirplaneRefuelingTwoJobsDecisionIff
 import AFTD.Kb.Tcs.Op3354AirplaneRefuelingTwoJobsOrderIff
 import AFTD.Kb.Tcs.Op3393InterlacingBoundNotAttainedOfCoprime
 import AFTD.Kb.Tcs.Op3393InterlacingBoundNotAttainedOfEvenNotDvd
+import AFTD.Kb.Tcs.Op3437SquareChromaticLeNineOfCardLeNine
 import AFTD.Kb.Tcs.Op3440KConnectedLongestCycleLengthGt
 import AFTD.Kb.Tcs.Op3440LongestCycleLengthLeLongestPathLengthAddOne
 import AFTD.Kb.Tcs.Op360SingleCounterUpdateStrictlyLessExpressive
@@ -18653,6 +18663,7 @@ import AFTD.Kb.Tcs.PermSignedLcmTwoOrderSum
 import AFTD.Kb.Tcs.PermSignedLcmTwoSubOrder
 import AFTD.Kb.Tcs.PermSignedOrderSum
 import AFTD.Kb.Tcs.PermTwoBlockFiberCard
+import AFTD.Kb.Tcs.PermanentRowMultilinear
 import AFTD.Kb.Tcs.PermutationObservationTwoMoments
 import AFTD.Kb.Tcs.PermutationOrderProb
 import AFTD.Kb.Tcs.PermutationOrderProbSum
@@ -19286,6 +19297,9 @@ import AFTD.Kb.Tcs.QaryDeletionCollision
 import AFTD.Kb.Tcs.QaryDeletionNumEmbeddings
 import AFTD.Kb.Tcs.QaryMultipleDeletionHinge
 import AFTD.Kb.Tcs.QaryRunCountGe
+import AFTD.Kb.Tcs.QarySymmetricChannelApply
+import AFTD.Kb.Tcs.QarySymmetricCriticalOrder
+import AFTD.Kb.Tcs.QarySymmetricCriticalOrderGtOne
 import AFTD.Kb.Tcs.QaryTwoDeletionHinge
 import AFTD.Kb.Tcs.QaryTwoDeletionPosterior
 import AFTD.Kb.Tcs.QracAngleObservable
@@ -19823,6 +19837,7 @@ import AFTD.Kb.Tcs.RendezvousAlgorithm
 import AFTD.Kb.Tcs.RendezvousWithin
 import AFTD.Kb.Tcs.RentOrBuyCost
 import AFTD.Kb.Tcs.RentOrBuyNumRuns
+import AFTD.Kb.Tcs.RenyiDiv
 import AFTD.Kb.Tcs.RenyiEntropy
 import AFTD.Kb.Tcs.RepairedPerfectCodesRegularDegreeGeTwo
 import AFTD.Kb.Tcs.RepeatedFourShoreEndpointAndOppositeCount
@@ -20969,6 +20984,8 @@ import AFTD.Kb.Tcs.StarTupleH
 import AFTD.Kb.Tcs.StarTupleS
 import AFTD.Kb.Tcs.StcReductionGadget
 import AFTD.Kb.Tcs.StcReductionWeight
+import AFTD.Kb.Tcs.StdBasisProjector
+import AFTD.Kb.Tcs.StdBasisProjectorRankLeOne
 import AFTD.Kb.Tcs.StdTrichotomousSubsingletonCod
 import AFTD.Kb.Tcs.StdTrichotomousSubsingletonDom
 import AFTD.Kb.Tcs.StepFunctionSigma
@@ -21087,6 +21104,7 @@ import AFTD.Kb.Tcs.SumPowPauliSize
 import AFTD.Kb.Tcs.SumRangeSqAddGe
 import AFTD.Kb.Tcs.SumRangeSumRangeSwap
 import AFTD.Kb.Tcs.SumSingularValuesRpowEqSumSorted
+import AFTD.Kb.Tcs.SumStdBasisProjector
 import AFTD.Kb.Tcs.SumsetDotProductSet
 import AFTD.Kb.Tcs.SumsetFinsetSortedVector
 import AFTD.Kb.Tcs.SumsetFirstNonzeroPos
@@ -21586,11 +21604,13 @@ import AFTD.Kb.Tcs.TournamentExistsDecyclingMatrix
 import AFTD.Kb.Tcs.TournamentExistsFamilyLengthEqInversionNumber
 import AFTD.Kb.Tcs.TournamentFourArborescenceMaximizerIsNearRegular
 import AFTD.Kb.Tcs.TournamentFourNotNearRegularExistsImproving
+import AFTD.Kb.Tcs.TournamentInDegree
 import AFTD.Kb.Tcs.TournamentInversionNumberLeDijoin
 import AFTD.Kb.Tcs.TournamentInversionNumberReverse
 import AFTD.Kb.Tcs.TournamentIsKing
 import AFTD.Kb.Tcs.TournamentIsKingOfMaxOutdegree
 import AFTD.Kb.Tcs.TournamentIsNearRegular
+import AFTD.Kb.Tcs.TournamentIsParityColoured
 import AFTD.Kb.Tcs.TournamentIsStrongKing
 import AFTD.Kb.Tcs.TournamentIsUniversal
 import AFTD.Kb.Tcs.TournamentMaxOutDegreeIsStrongKing
@@ -21615,6 +21635,7 @@ import AFTD.Kb.Tcs.TournamentStrongKingIffInNeighborOutDegreeLe
 import AFTD.Kb.Tcs.TournamentSumOutCount
 import AFTD.Kb.Tcs.TournamentTwoPathDiffEqOutDegreeDiff
 import AFTD.Kb.Tcs.TournamentUniversalKingsIffMaxOutdegree
+import AFTD.Kb.Tcs.TournamentY
 import AFTD.Kb.Tcs.TrPauliOfNeOne
 import AFTD.Kb.Tcs.TraceHilbertSchmidtCauchySchwarz
 import AFTD.Kb.Tcs.TraceWalshCoeff
@@ -22383,6 +22404,10 @@ import AFTD.Kb.Tcs.WordOccurrenceCoverageAbabaAba
 import AFTD.Kb.Tcs.WordOccurrenceCoverageNonempty
 import AFTD.Kb.Tcs.WordOccurrenceCoverageSubset
 import AFTD.Kb.Tcs.WordProj
+import AFTD.Kb.Tcs.WordSubstIsNonerasing
+import AFTD.Kb.Tcs.WordSubstIsNonperiodic
+import AFTD.Kb.Tcs.WordSubstIsPeriodic
+import AFTD.Kb.Tcs.WordSubstSolves
 import AFTD.Kb.Tcs.WordSubstrings
 import AFTD.Kb.Tcs.WordSuffixes
 import AFTD.Kb.Tcs.WorstCaseZeroCyclicInsertionNumber

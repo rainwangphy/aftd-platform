@@ -8642,6 +8642,7 @@ import AFTD.Kb.Tcs.ArbitraryCoreCenteredTipIncidenceRank
 import AFTD.Kb.Tcs.ArbitraryCorePlantedTipIncidencePolynomialWeightRank
 import AFTD.Kb.Tcs.ArbitraryCorePlantedTipIncidenceRank
 import AFTD.Kb.Tcs.ArbitraryCoreTerminalPaintRootedReconstruction
+import AFTD.Kb.Tcs.ArccosHyperplaneRatioLowerBound
 import AFTD.Kb.Tcs.ArchimedeanRatioGtOne
 import AFTD.Kb.Tcs.AreCompatiblePerms
 import AFTD.Kb.Tcs.AreCompatiblePermutations
@@ -9065,6 +9066,7 @@ import AFTD.Kb.Tcs.BoolFourierParsevalIdentityAuxHL2
 import AFTD.Kb.Tcs.BoolFourierXorVec
 import AFTD.Kb.Tcs.BoolNextToTopAnfCount
 import AFTD.Kb.Tcs.BoolParentPairMoments
+import AFTD.Kb.Tcs.BoolProductWeightNoLiteralSatisfied
 import AFTD.Kb.Tcs.BoolSumEqCardFilter
 import AFTD.Kb.Tcs.BoolThresholdMarginalSum
 import AFTD.Kb.Tcs.BoolThresholdPairSum
@@ -9363,6 +9365,7 @@ import AFTD.Kb.Tcs.CardLeMooreBound
 import AFTD.Kb.Tcs.CardLeOfIsExpandable
 import AFTD.Kb.Tcs.CardLeTwentyFiveOfRegularEightTriangleDistinct
 import AFTD.Kb.Tcs.CardLeTwentyNineOfRegularEightTriangleDistinct
+import AFTD.Kb.Tcs.CardLeTwoPowOfDistinguishes
 import AFTD.Kb.Tcs.CardPairsWithGap
 import AFTD.Kb.Tcs.CardPauliErrorsLe
 import AFTD.Kb.Tcs.CardPauliStringsExactSupport
@@ -11223,6 +11226,7 @@ import AFTD.Kb.Tcs.CycleGraphIsCycleFactor
 import AFTD.Kb.Tcs.CycleGraphLeCycleWithTwoChords
 import AFTD.Kb.Tcs.CycleGraphRootedConnectedVertexSubsetCount
 import AFTD.Kb.Tcs.CycleGraphSixBookRamseyWitness
+import AFTD.Kb.Tcs.CycleGraphThreeHasCooperativeColoringTriple
 import AFTD.Kb.Tcs.CycleGraphThreeNoCooperativeColoring
 import AFTD.Kb.Tcs.CycleGreedyCosts
 import AFTD.Kb.Tcs.CycleGreedyCostsMeasurable
@@ -12371,6 +12375,8 @@ import AFTD.Kb.Tcs.DiscountedRecoveryBound
 import AFTD.Kb.Tcs.DiscountedRecoveryBoundPos
 import AFTD.Kb.Tcs.DiscountedValue
 import AFTD.Kb.Tcs.DiscreteDist
+import AFTD.Kb.Tcs.DiscreteExponentialDawsonSankoff
+import AFTD.Kb.Tcs.DiscreteExponentialDawsonSankoffCoefficientPos
 import AFTD.Kb.Tcs.DiscreteIntervals
 import AFTD.Kb.Tcs.DiscreteIntervalsP
 import AFTD.Kb.Tcs.DiscreteLevelOneToThreeRatio
@@ -12405,6 +12411,7 @@ import AFTD.Kb.Tcs.DistinctSubsetSumsRootMatrixOneApply
 import AFTD.Kb.Tcs.DistinctSubsetSumsRootMatrixPosDef
 import AFTD.Kb.Tcs.DistinctTriples
 import AFTD.Kb.Tcs.DistinctTriplesCard
+import AFTD.Kb.Tcs.DistinguishesComplementOfMinimal
 import AFTD.Kb.Tcs.DivideAndConquerEqualRootsRecurrence
 import AFTD.Kb.Tcs.DivideAndConquerMergesortRecurrence
 import AFTD.Kb.Tcs.DivideAndConquerRecursionTree
@@ -12665,6 +12672,7 @@ import AFTD.Kb.Tcs.EvalMatrix3TriadSmulRight
 import AFTD.Kb.Tcs.EvalNetwork
 import AFTD.Kb.Tcs.EvalOrderedTriple
 import AFTD.Kb.Tcs.EvalThrLits
+import AFTD.Kb.Tcs.EvenCardInterSymmDiff
 import AFTD.Kb.Tcs.EvenComponentA
 import AFTD.Kb.Tcs.EvenComponentB
 import AFTD.Kb.Tcs.EvenComponentC
@@ -13405,6 +13413,7 @@ import AFTD.Kb.Tcs.GaussPauliExpect
 import AFTD.Kb.Tcs.GaussPauliFrame
 import AFTD.Kb.Tcs.GaussianBinomial
 import AFTD.Kb.Tcs.GaussianBinomialZeroRight
+import AFTD.Kb.Tcs.GaussianHyperplaneAgreementProbability
 import AFTD.Kb.Tcs.GaussianMajorityError
 import AFTD.Kb.Tcs.GaussianMajorityErrorLeHalf
 import AFTD.Kb.Tcs.GaussianMajorityErrorNonneg
@@ -15995,6 +16004,7 @@ import AFTD.Kb.Tcs.MaxSatObjectiveFunction
 import AFTD.Kb.Tcs.MaxSatSdpIntegralityRatio
 import AFTD.Kb.Tcs.MaxSatSdpIntegralityRatioLeOfInstance
 import AFTD.Kb.Tcs.MaxSatTwoBranchRounding
+import AFTD.Kb.Tcs.MaxSatTwoBranchRoundingIsDistribution
 import AFTD.Kb.Tcs.MaxVertexDiscrepancy
 import AFTD.Kb.Tcs.MaximalChainLowerSet
 import AFTD.Kb.Tcs.MaximalChainMapAutomorphism
@@ -16402,6 +16412,8 @@ import AFTD.Kb.Tcs.NAEtoColorReductionGraph
 import AFTD.Kb.Tcs.NAEtoColorSatisfiesClause
 import AFTD.Kb.Tcs.NAEtoColorSatisfiesNAE3
 import AFTD.Kb.Tcs.NPHard
+import AFTD.Kb.Tcs.Nae3satBoolLanguage
+import AFTD.Kb.Tcs.Nae3satFormulaCode
 import AFTD.Kb.Tcs.NaeAngleContraction
 import AFTD.Kb.Tcs.NaeAngleContractionStrong
 import AFTD.Kb.Tcs.NaeAnglePoly
@@ -18616,6 +18628,7 @@ import AFTD.Kb.Tcs.PathGraphDegreeLeTwo
 import AFTD.Kb.Tcs.PathGraphEndpointConnectedVertexSubsetCount
 import AFTD.Kb.Tcs.PathGraphEndpointPairConnectedCount
 import AFTD.Kb.Tcs.PathGraphHittingTimeIndexStrictOfNotIso
+import AFTD.Kb.Tcs.PathGraphHittingTimeIndexUpperBound
 import AFTD.Kb.Tcs.PathGraphMaximalityHittingTimeIndex
 import AFTD.Kb.Tcs.PathGraphThreeStackingNumberEqTreeEstimate
 import AFTD.Kb.Tcs.PathGraphTwoStackingNumberEqTreeEstimate

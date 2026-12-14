@@ -5669,6 +5669,7 @@ import AFTD.Kb.Physics.CradlePoleComparison
 import AFTD.Kb.Physics.CradlePoleFrequencyRounding
 import AFTD.Kb.Physics.CradleRoundedUniformFrequencies
 import AFTD.Kb.Physics.CradleRoundingMonotoneCorrection
+import AFTD.Kb.Physics.CradleUnitMass
 import AFTD.Kb.Physics.CradleWeightedFrequencyRounding
 import AFTD.Kb.Physics.CreateAnnihilate
 import AFTD.Kb.Physics.CreateAnnihilateCreateAnnihilateCardEqTwo
@@ -7213,6 +7214,7 @@ import AFTD.Kb.Physics.PerfectCradleExponentialGapBudget
 import AFTD.Kb.Physics.PerfectCradleLinearGapBudget
 import AFTD.Kb.Physics.PerfectCradleLongChainDispersion
 import AFTD.Kb.Physics.PerfectCradleLongChainDispersionUpper
+import AFTD.Kb.Physics.PerfectCradleMinimumMassUnitsOne
 import AFTD.Kb.Physics.PerfectCradleNearLinearGapBudget
 import AFTD.Kb.Physics.PerfectCradleQuadraticLogDeficit
 import AFTD.Kb.Physics.PerfectCradleQuarticGapBudget
@@ -8454,8 +8456,11 @@ import AFTD.Kb.Physics.TraceBinomialGap
 import AFTD.Kb.Physics.TraceBinomialGapOfCommute
 import AFTD.Kb.Physics.TreeDegreeSqSum
 import AFTD.Kb.Physics.TreeEntanglementInvariant
+import AFTD.Kb.Physics.TreeGraphStateExtremalGraph
+import AFTD.Kb.Physics.TreeGraphStateExtremalTilts
 import AFTD.Kb.Physics.TreeGraphStateTripartiteInfo
 import AFTD.Kb.Physics.TreeGraphStateTripartiteInfoTrivialZero
+import AFTD.Kb.Physics.TreeGraphStateXAmplitude
 import AFTD.Kb.Physics.TreeKatzIsingF
 import AFTD.Kb.Physics.TreeSubmatrixDim
 import AFTD.Kb.Physics.TreeSubmatrixKer
@@ -9057,6 +9062,7 @@ import AFTD.Kb.Tcs.BidirectedIncidence
 import AFTD.Kb.Tcs.BidirectedIsCubic
 import AFTD.Kb.Tcs.BidirectedIsSimple
 import AFTD.Kb.Tcs.BidirectedK33Src
+import AFTD.Kb.Tcs.BidirectedK33Tgt
 import AFTD.Kb.Tcs.BidirectedK4Src
 import AFTD.Kb.Tcs.BidirectedK4Tgt
 import AFTD.Kb.Tcs.BidirectedMod6Flow
@@ -9457,6 +9463,7 @@ import AFTD.Kb.Tcs.BoundaryTwoExtraShoresPositiveBarrierCountImpossible
 import AFTD.Kb.Tcs.BoundedDegreeDisjointNeighborUnion
 import AFTD.Kb.Tcs.BoundedDegreeHubUniqueExternalNeighbor
 import AFTD.Kb.Tcs.BoundedDegreeRamseyArithmeticBound
+import AFTD.Kb.Tcs.BoundedMemoryPolicy
 import AFTD.Kb.Tcs.BoundingBox
 import AFTD.Kb.Tcs.BoundingBoxContains
 import AFTD.Kb.Tcs.BoxPattern
@@ -12967,6 +12974,8 @@ import AFTD.Kb.Tcs.EqualityGraph
 import AFTD.Kb.Tcs.EqualityTreeEval
 import AFTD.Kb.Tcs.EquivPermPermMatrixMemUnitaryGroup
 import AFTD.Kb.Tcs.EquivariantSimplicialMapBarycentricToJoin
+import AFTD.Kb.Tcs.ErasedBscBinaryPowerSumAntipodalSymm
+import AFTD.Kb.Tcs.ErasedBscSupercriticalThresholdIff
 import AFTD.Kb.Tcs.ErdosGinzburgZivConstant
 import AFTD.Kb.Tcs.ErdosGyarfasHasSetColoring
 import AFTD.Kb.Tcs.ErdosGyarfasIsSetColoring
@@ -15282,6 +15291,7 @@ import AFTD.Kb.Tcs.IsProperCrossingAtAxes
 import AFTD.Kb.Tcs.IsProperCrossingAtSymm
 import AFTD.Kb.Tcs.IsProperListColoring
 import AFTD.Kb.Tcs.IsProperOrthogonalProjection
+import AFTD.Kb.Tcs.IsProphetUtility
 import AFTD.Kb.Tcs.IsPseudometric
 import AFTD.Kb.Tcs.IsPureMask
 import AFTD.Kb.Tcs.IsPureStabilizerState

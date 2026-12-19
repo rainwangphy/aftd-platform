@@ -1,0 +1,169 @@
+{
+ "generated": 1797683408,
+ "timezone": "Asia/Shanghai (UTC+8)",
+ "day": "2026-12-20",
+ "start": 1797681600,
+ "now_min": 30.1,
+ "release_at": "20:00",
+ "cc_hours": [],
+ "lanes": [
+  {
+   "id": "scheduler",
+   "name": "Scheduler",
+   "role": "Keeps the clock, no model: readings, sessions, release.",
+   "state": "working",
+   "doing": "Keeping the clock",
+   "last": 1797769806,
+   "track": [
+    [
+     0.0,
+     30.1,
+     "working"
+    ]
+   ]
+  },
+  {
+   "id": "gemini",
+   "name": "Proving",
+   "role": "Proves the most valuable ready statement; splits failures.",
+   "state": "working",
+   "doing": "Starting Lean",
+   "last": 1797769365,
+   "track": [
+    [
+     0.0,
+     30.1,
+     "working"
+    ]
+   ]
+  },
+  {
+   "id": "deepseek",
+   "name": "Off-peak proving",
+   "role": "Proves in the provider's cheaper hours.",
+   "state": "working",
+   "doing": "Proving: combinatorics",
+   "last": 1797681331,
+   "track": [
+    [
+     0.0,
+     30.1,
+     "working"
+    ]
+   ]
+  },
+  {
+   "id": "formalize",
+   "name": "Formalizing",
+   "role": "States new papers' problems and results in Lean.",
+   "state": "working",
+   "doing": "Stating a paper's result",
+   "last": 1797679771,
+   "track": [
+    [
+     0.0,
+     30.1,
+     "working"
+    ]
+   ]
+  },
+  {
+   "id": "proposing",
+   "name": "Proposing",
+   "role": "Starts the sessions that raise AFTD's own questions.",
+   "state": "working",
+   "doing": "A session is raising questions",
+   "last": 1797768123,
+   "track": [
+    [
+     0.0,
+     30.1,
+     "working"
+    ]
+   ]
+  },
+  {
+   "id": "frontier",
+   "name": "Frontier agent",
+   "role": "Codex: what the lanes hand up, reviews, new questions. Claude Code: checks the results rated top.",
+   "state": "working",
+   "doing": "3 Codex, 0 Claude Code",
+   "last": null,
+   "track": [
+    [
+     0.0,
+     30.1,
+     "working"
+    ]
+   ]
+  }
+ ],
+ "today": {
+  "proved": 3,
+  "proved_other": 3,
+  "stated": 0,
+  "stated_other": 6,
+  "research": 0,
+  "research_tiers": {
+   "top": 0,
+   "medium": 0,
+   "low": 0
+  },
+  "adopted": 4,
+  "problems": 0,
+  "results": 0,
+  "handed_up": 1,
+  "closed": 0,
+  "inbox_waiting": 178
+ },
+ "schedule": [
+  {
+   "at": "All day",
+   "what": "The frontier agent's sessions",
+   "state": "running"
+  },
+  {
+   "at": "10:30",
+   "what": "Reading the day's new papers",
+   "state": "next",
+   "began": null,
+   "ended": null
+  },
+  {
+   "at": "13:30",
+   "what": "Reading the day's new papers",
+   "state": "next",
+   "began": null,
+   "ended": null
+  },
+  {
+   "at": "20:00",
+   "what": "The daily release: news, site, explanations",
+   "state": "running"
+  }
+ ],
+ "events": [
+  {
+   "min": 0.0,
+   "kind": "publish",
+   "state": "done",
+   "end": 30.0,
+   "label": "release"
+  },
+  {
+   "min": 870.0,
+   "kind": "next",
+   "label": "reading"
+  },
+  {
+   "min": 1050.0,
+   "kind": "next",
+   "label": "reading"
+  },
+  {
+   "min": 1440,
+   "kind": "next",
+   "label": "release"
+  }
+ ]
+}

@@ -606,6 +606,7 @@ import AFTD.Kb.GameTheoryEconomics.Bz3PropsPattern
 import AFTD.Kb.GameTheoryEconomics.Bz3SumFour
 import AFTD.Kb.GameTheoryEconomics.CSingleCrossing
 import AFTD.Kb.GameTheoryEconomics.CakeAllocationUsesAtMostCuts
+import AFTD.Kb.GameTheoryEconomics.CakeHalfPoint
 import AFTD.Kb.GameTheoryEconomics.CanForce
 import AFTD.Kb.GameTheoryEconomics.CanForceOfMajority
 import AFTD.Kb.GameTheoryEconomics.CandidateMetricQuadraticCost
@@ -3120,6 +3121,7 @@ import AFTD.Kb.GameTheoryEconomics.Op4061PartialBranchFourGtTwoAtFive
 import AFTD.Kb.GameTheoryEconomics.Op4061PartialBranchFourLeTwo
 import AFTD.Kb.GameTheoryEconomics.Op4061PartialBranchTwo
 import AFTD.Kb.GameTheoryEconomics.Op4155PartialGoodsLeAgents
+import AFTD.Kb.GameTheoryEconomics.Op4155PartialPmmsImpliesPairActual
 import AFTD.Kb.GameTheoryEconomics.Op4155PartialThreeAgentsThreeGoods
 import AFTD.Kb.GameTheoryEconomics.Op561ExistsOfRatioGt
 import AFTD.Kb.GameTheoryEconomics.Op561HasOnlineAlgorithmMono
@@ -10569,6 +10571,7 @@ import AFTD.Kb.Tcs.CardStarDisjointEqChoose
 import AFTD.Kb.Tcs.CardThreeSubsetsFin
 import AFTD.Kb.Tcs.CardTwoStackSortablePermEndingInZero
 import AFTD.Kb.Tcs.CarouselDist
+import AFTD.Kb.Tcs.CarouselIsResolvingSet
 import AFTD.Kb.Tcs.CarouselPhi
 import AFTD.Kb.Tcs.CarouselTournament
 import AFTD.Kb.Tcs.CarpoolBackwardStepSlackIncrease

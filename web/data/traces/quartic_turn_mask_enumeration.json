@@ -1,0 +1,1 @@
+{"name":"quartic_turn_mask_enumeration","v":1,"source_hash":"1ab524c0d6fb907d","lines":["⊢ QTurn22.survivors = QTurn22.tours22"],"goals":[[0]],"steps":[{"line":190,"col":82,"end_line":190,"end_col":96,"tactic":"decide +kernel","before":[0],"after":[],"used":[]}],"steps_total":1,"truncated":false}

@@ -1,0 +1,1 @@
+{"name":"condorcet_clock_sibling_variance_obstruction","v":1,"source_hash":"d0b74123ad8b026f","lines":["⊢ ClockCut.drift 1 < -(8 / 10000000) ∧ 0 < ClockCut.drift (11 / 10)"],"goals":[[0]],"steps":[{"line":25,"col":2,"end_line":25,"end_col":16,"tactic":"decide +kernel","before":[0],"after":[],"used":[]}],"steps_total":1,"truncated":false}

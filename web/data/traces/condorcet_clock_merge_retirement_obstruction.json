@@ -1,0 +1,1 @@
+{"name":"condorcet_clock_merge_retirement_obstruction","v":1,"source_hash":"366b2d1907698e41","lines":["⊢ ClockDrop.split + 33 / 10000 < ClockDrop.merged"],"goals":[[0]],"steps":[{"line":32,"col":2,"end_line":32,"end_col":16,"tactic":"decide +kernel","before":[0],"after":[],"used":[]}],"steps_total":1,"truncated":false}

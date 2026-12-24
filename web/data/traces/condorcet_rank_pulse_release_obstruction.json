@@ -1,0 +1,1 @@
+{"name":"condorcet_rank_pulse_release_obstruction","v":1,"source_hash":"34f9641ed887d520","lines":["⊢ PulseTest.twoShared (1 / 25) + 11 / 10000 < PulseTest.independent (1 / 25)"],"goals":[[0]],"steps":[{"line":32,"col":2,"end_line":32,"end_col":16,"tactic":"decide +kernel","before":[0],"after":[],"used":[]}],"steps_total":1,"truncated":false}

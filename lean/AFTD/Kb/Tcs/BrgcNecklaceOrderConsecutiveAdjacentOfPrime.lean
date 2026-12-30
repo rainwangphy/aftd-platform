@@ -12,7 +12,7 @@ import AFTD.Kb.Tcs.BitwordRotate
 
 Topic: combinatorics   Node: 1d1a7512eb6e
 
-Provenance: original. Related work: arXiv:2610.24758 (Optimal single-track Gray codes from Gray-ordered necklaces), Conjecture 1 (prime case of a conjecture from 2007), Sec. 1. The paper verifies it for all primes n <= 47 by computation and proves it implies optimal single-track Gray codes; it fails for composite n such as 6 and 9.
+Provenance: formalization of a published result. Source: Conjecture 1 of arXiv:2610.24758 (prime case of a conjecture of Degni and Drisko, 2007). Proved earlier at every length, in Lean, at https://github.com/emzeay/degni-drisko-conjecture (2026-12-05); the proof here is a different argument for prime lengths.
 
 For every prime n, consecutive necklaces of D_n (the nonconstant binary necklaces of length n ordered by the binary reflected Gray code rank of their first occurrence) are adjacent in the necklace graph Q_n: some representatives differ in exactly one bit.
 -/

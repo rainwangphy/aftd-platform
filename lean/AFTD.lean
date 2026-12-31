@@ -8,6 +8,7 @@ import AFTD.Kb.GameTheoryEconomics.AGGameNormalized
 import AFTD.Kb.GameTheoryEconomics.AGGamePureNE
 import AFTD.Kb.GameTheoryEconomics.AcceptedReports
 import AFTD.Kb.GameTheoryEconomics.AddPendantEdge
+import AFTD.Kb.GameTheoryEconomics.AdditiveOrientedTieUnique
 import AFTD.Kb.GameTheoryEconomics.AdditiveSumLeOfTwoBundlesCover
 import AFTD.Kb.GameTheoryEconomics.AdditiveValuation
 import AFTD.Kb.GameTheoryEconomics.AdditiveValuationBundleLastCases
@@ -1948,6 +1949,8 @@ import AFTD.Kb.GameTheoryEconomics.EfcSubsidiesRealizeSplitConstraints
 import AFTD.Kb.GameTheoryEconomics.EfcThreeSubmodularExample
 import AFTD.Kb.GameTheoryEconomics.EfcTrimmedCopyCount
 import AFTD.Kb.GameTheoryEconomics.EfcTwoBadDonors
+import AFTD.Kb.GameTheoryEconomics.EfxAdditiveColumnFailureIff
+import AFTD.Kb.GameTheoryEconomics.EfxAdditiveFailureTieTest
 import AFTD.Kb.GameTheoryEconomics.EfxAllsourcePairBaseline
 import AFTD.Kb.GameTheoryEconomics.EfxAllsourcePairCode
 import AFTD.Kb.GameTheoryEconomics.EfxAllsourcePairFeasibleNat
@@ -1978,6 +1981,8 @@ import AFTD.Kb.GameTheoryEconomics.EfxAnchorLockStartSanity
 import AFTD.Kb.GameTheoryEconomics.EfxAnchorLockValues
 import AFTD.Kb.GameTheoryEconomics.EfxAnchorTwoLocksPreserveThree
 import AFTD.Kb.GameTheoryEconomics.EfxChainWitnessCompletionFailure
+import AFTD.Kb.GameTheoryEconomics.EfxColumnFailureIff
+import AFTD.Kb.GameTheoryEconomics.EfxColumnOrderedTies
 import AFTD.Kb.GameTheoryEconomics.EfxCommonOutsiderPair
 import AFTD.Kb.GameTheoryEconomics.EfxCommonReserveTwoThirdsLoss
 import AFTD.Kb.GameTheoryEconomics.EfxCyclicBlockedFourPositionsFailure
@@ -2257,6 +2262,7 @@ import AFTD.Kb.GameTheoryEconomics.EjrCompletionFromPooledReserve
 import AFTD.Kb.GameTheoryEconomics.EjrCompletionFromReserve
 import AFTD.Kb.GameTheoryEconomics.EjrCrossingMajorityCore
 import AFTD.Kb.GameTheoryEconomics.EjrCrossingProjectionCore
+import AFTD.Kb.GameTheoryEconomics.EjrCycleEarlyCommitments
 import AFTD.Kb.GameTheoryEconomics.EjrDegreeShiftPair
 import AFTD.Kb.GameTheoryEconomics.EjrDensityForcedPrefix
 import AFTD.Kb.GameTheoryEconomics.EjrDensityTrapProfile
@@ -2507,7 +2513,9 @@ import AFTD.Kb.GameTheoryEconomics.EnvyFreeConsecutiveHouseCouplingLossDelta
 import AFTD.Kb.GameTheoryEconomics.EnvyFreeCouplingLossMemUnitInterval
 import AFTD.Kb.GameTheoryEconomics.EnvyFreeMinCouplingLoss
 import AFTD.Kb.GameTheoryEconomics.EnvyPathToChoice
+import AFTD.Kb.GameTheoryEconomics.EpistemicBlockedPair
 import AFTD.Kb.GameTheoryEconomics.EpistemicHittingForward
+import AFTD.Kb.GameTheoryEconomics.EpistemicJointBundleOwner
 import AFTD.Kb.GameTheoryEconomics.EpistemicResidualExtension
 import AFTD.Kb.GameTheoryEconomics.EpistemicSlotMatching
 import AFTD.Kb.GameTheoryEconomics.EpistemicTwoObserversNoCommonBundle
@@ -2798,6 +2806,7 @@ import AFTD.Kb.GameTheoryEconomics.FiniteColorCutSigning
 import AFTD.Kb.GameTheoryEconomics.FiniteColumnSwitchImprovement
 import AFTD.Kb.GameTheoryEconomics.FiniteEnvyCycleImprovement
 import AFTD.Kb.GameTheoryEconomics.FiniteFunctionExistsPositivePeriod
+import AFTD.Kb.GameTheoryEconomics.FiniteHolderThresholdIff
 import AFTD.Kb.GameTheoryEconomics.FiniteImperfectGame
 import AFTD.Kb.GameTheoryEconomics.FiniteImperfectGameActionAtSameInfoLabel
 import AFTD.Kb.GameTheoryEconomics.FiniteImperfectGameInfoWellFormed
@@ -5592,6 +5601,7 @@ import AFTD.Kb.GameTheoryEconomics.RedistributionTradeMultiplierEqCharacteristic
 import AFTD.Kb.GameTheoryEconomics.RedistributionTradeWithout
 import AFTD.Kb.GameTheoryEconomics.ReefxAndEf1SingleAgent
 import AFTD.Kb.GameTheoryEconomics.ReefxNoPrescribedMmsFraction
+import AFTD.Kb.GameTheoryEconomics.ReefxWithOnePossibleEnvy
 import AFTD.Kb.GameTheoryEconomics.RegretToPayoff
 import AFTD.Kb.GameTheoryEconomics.RegularWordSubtractionDfaThree
 import AFTD.Kb.GameTheoryEconomics.RegularWordSubtractionGameState
@@ -20580,6 +20590,7 @@ import AFTD.Kb.Tcs.KneserOverlapLinearPriceObstruction
 import AFTD.Kb.Tcs.KneserOverlapLocalGapObstruction
 import AFTD.Kb.Tcs.KneserOverlapMarkedRank
 import AFTD.Kb.Tcs.KneserOverlapMissReduction
+import AFTD.Kb.Tcs.KneserOverlapMonotoneMixture
 import AFTD.Kb.Tcs.KneserOverlapNestedDensity
 import AFTD.Kb.Tcs.KneserOverlapOppositeShifts
 import AFTD.Kb.Tcs.KneserOverlapPivotSchedule
@@ -20995,9 +21006,12 @@ import AFTD.Kb.Tcs.LongHoleThreeCopFailureForcesHighDegreeAsteroidalTriple
 import AFTD.Kb.Tcs.LongHoleTriangleFreeCopBoundOfMaxDegree
 import AFTD.Kb.Tcs.LongHoleTriangleFreeFailureForcesFan
 import AFTD.Kb.Tcs.LongHoleTwoConsecutiveLosses
+import AFTD.Kb.Tcs.LongHoleUnblockedConsecutiveSubstitutions
 import AFTD.Kb.Tcs.LongHoleUnblockedCycleReplacement
 import AFTD.Kb.Tcs.LongHoleUnblockedFailureForcesAsteroidalCaps
 import AFTD.Kb.Tcs.LongHoleUnblockedLossForcesOppositeBranches
+import AFTD.Kb.Tcs.LongHoleUnblockedOppositeShiftContact
+import AFTD.Kb.Tcs.LongHoleUnblockedSeparatedShiftRegions
 import AFTD.Kb.Tcs.LongWagnerThreeCubeBound
 import AFTD.Kb.Tcs.LongestCommonPrefix
 import AFTD.Kb.Tcs.LongestCommonPrefixNilLeft
@@ -29880,6 +29894,7 @@ import AFTD.Kb.Tcs.TwoArmXA
 import AFTD.Kb.Tcs.TwoArmXarm
 import AFTD.Kb.Tcs.TwoArmXcross
 import AFTD.Kb.Tcs.TwoArmXfree
+import AFTD.Kb.Tcs.TwoBlockSeqP
 import AFTD.Kb.Tcs.TwoBoxCounterexampleFamily
 import AFTD.Kb.Tcs.TwoBoxDeadlineInst
 import AFTD.Kb.Tcs.TwoBoxDtdAfterBoxZero
@@ -30183,6 +30198,7 @@ import AFTD.Kb.Tcs.UlamInsertionCardBound
 import AFTD.Kb.Tcs.UlamLcs
 import AFTD.Kb.Tcs.UlamLiftedBallStrict
 import AFTD.Kb.Tcs.UlamMergeOrders
+import AFTD.Kb.Tcs.UlamPackedGramBound
 import AFTD.Kb.Tcs.UlamPartialWordCount
 import AFTD.Kb.Tcs.UlamPolynomialAnticode
 import AFTD.Kb.Tcs.UlamPolynomialStructure

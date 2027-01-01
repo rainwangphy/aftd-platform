@@ -1,0 +1,1 @@
+{"name":"op_4789_count_three_one","v":1,"source_hash":"5a3bf1260d0fb0f9","lines":["⊢ modular_exact_subset_sum_count 3 1 = 4"],"goals":[[0]],"steps":[{"line":4,"col":2,"end_line":4,"end_col":5,"tactic":"rfl","before":[0],"after":[],"used":["instOfNatNat","Nat","modular_exact_subset_sum_count","Eq.refl","OfNat.ofNat"]}],"steps_total":1,"truncated":false}

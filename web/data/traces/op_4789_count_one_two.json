@@ -1,0 +1,1 @@
+{"name":"op_4789_count_one_two","v":1,"source_hash":"df1aad7201bf2375","lines":["⊢ modular_exact_subset_sum_count 1 2 = 4"],"goals":[[0]],"steps":[{"line":4,"col":2,"end_line":4,"end_col":5,"tactic":"rfl","before":[0],"after":[],"used":["instOfNatNat","Nat","modular_exact_subset_sum_count","Eq.refl","OfNat.ofNat"]}],"steps_total":1,"truncated":false}

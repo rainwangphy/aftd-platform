@@ -29935,6 +29935,7 @@ import AFTD.Kb.Tcs.StDonorObstruction
 import AFTD.Kb.Tcs.StDonorSplice
 import AFTD.Kb.Tcs.StEvenComponents
 import AFTD.Kb.Tcs.StEvenIncidenceGain
+import AFTD.Kb.Tcs.StEveryMergeRequired
 import AFTD.Kb.Tcs.StExchangeCenters
 import AFTD.Kb.Tcs.StExtraContactObstructions
 import AFTD.Kb.Tcs.StFlexibleCountGain
@@ -31712,6 +31713,9 @@ import AFTD.Kb.Tcs.UlamRankCriterion
 import AFTD.Kb.Tcs.UlamRankGrid
 import AFTD.Kb.Tcs.UlamRankLift
 import AFTD.Kb.Tcs.UlamRankMesh
+import AFTD.Kb.Tcs.UlamRankPairAnticode
+import AFTD.Kb.Tcs.UlamRankPairBias
+import AFTD.Kb.Tcs.UlamRankPairSurvival
 import AFTD.Kb.Tcs.UlamRankProjection
 import AFTD.Kb.Tcs.UlamRankProjectionLoss
 import AFTD.Kb.Tcs.UlamRankProjectionThree
